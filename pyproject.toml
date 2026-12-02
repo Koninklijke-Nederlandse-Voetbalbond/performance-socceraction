@@ -37,7 +37,7 @@ hdf = ["tables"]
 kloppy = ["kloppy"]
 
 [tool.poetry.group.test.dependencies]
-pytest = "^7.4.2"
+pytest = ">=7.4.2,<10.0.0"
 pytest-mock = "^3.11.1"
 pytest-cov = "^4.1.0"
 coverage = {version = "^7.3.1", extras = ["toml"]}
